@@ -1,0 +1,21 @@
+MEME version 4
+
+ALPHABET= ACGT
+
+strands: + -
+
+Background letter frequencies
+A 0.25 C 0.25 G 0.25 T 0.25
+
+MOTIF MOTIF2_42
+letter-probability matrix: alength= 4 w= 9 nsites= 1000
+0.038	0.054	0.042	0.866
+0.004	0.0	0.996	0.0
+0.006	0.865	0.003	0.126
+0.857	0.034	0.04	0.069
+0.255	0.113	0.605	0.027
+0.035	0.067	0.042	0.856
+0.204	0.036	0.263	0.497
+0.226	0.346	0.222	0.206
+0.127	0.624	0.084	0.165
+URL 

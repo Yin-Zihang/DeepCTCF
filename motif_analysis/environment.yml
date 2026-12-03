@@ -1,0 +1,8 @@
+name: ctcf-motif
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.8.13
+  - meme=5.4.1
