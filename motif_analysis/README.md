@@ -34,7 +34,7 @@ The input contains 120,794 records. Deduplication removes 2,399 records and yiel
 
 Coordinates are 1-based, relative to the oriented sequence. All accepted intervals are on its positive strand. FIMO scans the complete input sequence; the classifier applies the positional filter afterward.
 
-| Matrix | FASTA | Accepted interval (41 bp) | Accepted interval (42 bp) |
+| Matrix | FASTA | Accepted interval (5 bp) | Accepted interval (6 bp) |
 |---|---|---|---|
 | motif1_7.meme | all.fasta | 15–33 | 16–34 |
 | motif2_41.meme | 41_full.fasta | 1–9 (motif-2) | — |
